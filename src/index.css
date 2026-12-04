@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-oven: #12100E;
+  --color-oven-surface: #1B1714;
+  --color-oven-elevated: #241F1B;
+  --color-flour: #F4EFE6;
+  --color-flour-muted: #DDD4C6;
+  --color-ink: #1C1714;
+  --color-ink-muted: #5E544A;
+  --color-tomato: #C83E2B;
+  --color-tomato-bright: #DC4B37;
+  --color-crust: #D99B38;
+  --color-ivory: #F5EFE6;
+  --color-ivory-muted: #B6ABA0;
+
+  --font-display: "Fraunces", Georgia, ui-serif, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #12100E;
+    color: #F5EFE6;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #12100E;
+    color: #F5EFE6;
+    overflow-x: clip;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #D99B38;
+    outline-offset: 2px;
+  }
+}
+
+.oven-grain {
+  background-image: radial-gradient(rgba(245, 239, 230, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(28, 23, 20, 0.045) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
